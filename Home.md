@@ -1,6 +1,13 @@
 ## Visão geral do projeto
 
-## Cronograma do projeto
+O GPC é um sistema de gestão de patrimônio comunitário desenvolvido para auxiliar o Rotary Club na administração e gerenciamento de itens hospitalares doados à comunidade. O objetivo principal do sistema é fornecer uma plataforma centralizada onde os membros do Rotary Club possam registrar, acompanhar e distribuir eficientemente os itens hospitalares, garantindo que as doações sejam utilizadas de forma adequada.
+
+### Recursos principais:
+* **_Cadastro de itens hospitalares_**: Os membros do Rotary Club podem adicionar informações detalhadas sobre os itens hospitalares doados, incluindo descrição, características, condições, datas de doação e outros detalhes relevantes.
+* **_Gerenciamento de estoque_**: O sistema permite que os membros acompanhem o estoque de itens hospitalares disponíveis, incluindo a quantidade atual, datas de entrada e saída, e locais de armazenamento.
+* **_Relatórios_** : O GPC gera relatórios para auxiliar na gestão da Rotary. Isso inclui informações como histórico completo de todas as doações realizadas, entre outros dados relevantes.
+* **_Notificações e alertas_**: O sistema pode enviar notificações automáticas aos membros do Rotary Club sobre novas solicitações de itens hospitalares, atualizações de status e outras informações importantes relacionadas às doações e ao gerenciamento do estoque.
+
 
 ## Contribuidores
 
