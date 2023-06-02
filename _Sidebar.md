@@ -6,7 +6,7 @@
   - [Visão Geral do Projeto](#visão-geral-do-projeto)
   - [Contribuidores](#contribuidores)
 
-- 🏢 **Arquitetura de Software**
+- 🏢 [**Arquitetura de Software**](#Arquitetura-de-Software)
   - [Componentes do Sistema](#componentes-do-sistema)
   - [Diagrama de Fluxo de Dados](#diagrama-de-fluxo-de-dados)
   - [Esquema do Banco de Dados](#esquema-do-banco-de-dados)
