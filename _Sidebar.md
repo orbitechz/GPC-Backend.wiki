@@ -18,5 +18,5 @@
   - [Documentação da API](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#documenta%C3%A7%C3%A3o-da-api)
 
 - ❔ [**FAQ**](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/FAQ)
-  - [Perguntas Gerais](#perguntas-gerais)
-  - [Solução de Problemas](#solução-de-problemas)
+  - [Perguntas Gerais](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki#perguntas-gerais)
+  - [Solução de Problemas](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki#solu%C3%A7%C3%A3o-de-problemas)
