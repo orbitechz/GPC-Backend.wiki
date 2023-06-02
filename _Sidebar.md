@@ -13,8 +13,8 @@
 
 - 📚 [**Documentação**](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o)
   - [Primeiros Passos](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#primeiros-passos)
+  - [Requisitos do Sistema](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#requisitos-do-sistema)
   - [Guia de Instalação](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#guia-de-instala%C3%A7%C3%A3o)
-  - [Instruções de Uso](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#instru%C3%A7%C3%B5es-de-uso)
   - [Documentação da API](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#documenta%C3%A7%C3%A3o-da-api)
 
 - ❔ **FAQ**
