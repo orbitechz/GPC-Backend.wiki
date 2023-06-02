@@ -4,7 +4,6 @@
 
 - 🏠 **Início**
   - [Visão Geral do Projeto](#visão-geral-do-projeto)
-  - [Cronograma do Projeto](#cronograma-do-projeto)
   - [Contribuidores](#contribuidores)
 
 - 🏢 **Arquitetura de Software**
