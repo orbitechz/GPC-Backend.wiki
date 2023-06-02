@@ -7,7 +7,7 @@
   - [Contribuidores](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki#contribuidores)
 
 - 🏢 [**Arquitetura de Software**](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Arquitetura-de-Software)
-  - [Componentes do Sistema](#componentes-do-sistema)
+  - [Histórias de Usuários](#componentes-do-sistema)
   - [Diagrama de Fluxo de Dados](#diagrama-de-fluxo-de-dados)
   - [Esquema do Banco de Dados](#esquema-do-banco-de-dados)
 
