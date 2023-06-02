@@ -3,8 +3,8 @@
 </div>
 
 - 🏠 [**Início**](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki)
-  - [Visão Geral do Projeto](#visão-geral-do-projeto)
-  - [Contribuidores](#contribuidores)
+  - [Visão Geral do Projeto](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki#vis%C3%A3o-geral-do-projeto)
+  - [Contribuidores](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki#contribuidores)
 
 - 🏢 [**Arquitetura de Software**](#arquitetura-de-software)
   - [Componentes do Sistema](#componentes-do-sistema)
