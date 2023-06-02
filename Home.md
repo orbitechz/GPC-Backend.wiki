@@ -1,4 +1,3 @@
-### Home
 ## Visão geral do projeto
 
 O GPC é um sistema de gestão de patrimônio comunitário desenvolvido para auxiliar o Rotary Club na administração e gerenciamento de itens hospitalares doados à comunidade. O objetivo principal do sistema é fornecer uma plataforma centralizada onde os membros do Rotary Club possam registrar, acompanhar e distribuir eficientemente os itens hospitalares, garantindo que as doações sejam utilizadas de forma adequada.
