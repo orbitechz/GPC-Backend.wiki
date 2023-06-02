@@ -17,6 +17,6 @@
   - [Guia de Instalação](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#guia-de-instala%C3%A7%C3%A3o)
   - [Documentação da API](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#documenta%C3%A7%C3%A3o-da-api)
 
-- ❔ **FAQ**
+- ❔ [**FAQ**](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/FAQ)
   - [Perguntas Gerais](#perguntas-gerais)
   - [Solução de Problemas](#solução-de-problemas)
