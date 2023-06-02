@@ -12,7 +12,7 @@
   - [Esquema do Banco de Dados](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Arquitetura-de-Software#esquema-do-banco-de-dados)
 
 - 📚 [**Documentação**](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o)
-  - [Primeiros Passos](#primeiros-passos)
+  - [Primeiros Passos](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#primeiros-passos)
   - [Guia de Instalação](#guia-de-instalação)
   - [Instruções de Uso](#instruções-de-uso)
   - [Documentação da API](#documentação-da-api)
