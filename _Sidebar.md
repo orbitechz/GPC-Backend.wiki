@@ -1,4 +1,6 @@
-<img src="https://github.com/grupo09-projeto-integrador/GPC-Backend/assets/97567643/0e8a3c04-3f62-452c-9d43-b53be23c231a" width="100" height="100" alt="image"/>
+<div align="center">
+  <img src="https://github.com/grupo09-projeto-integrador/GPC-Backend/assets/97567643/0e8a3c04-3f62-452c-9d43-b53be23c231a" width="100" height="100" alt="image">
+</div>
 
 - 🏠 **Início**
   - [Visão Geral do Projeto](#visão-geral-do-projeto)
