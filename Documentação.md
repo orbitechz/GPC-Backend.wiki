@@ -5,21 +5,55 @@ Nesta seção, você encontrará os passos iniciais para começar a utilizar o G
 * _**Instalação**_: Siga o Guia de Instalação para configurar corretamente o ambiente de desenvolvimento.
 * _**Configuração Inicial**_: Após a instalação, siga as instruções para realizar a configuração inicial do sistema.
 
+## Requisitos do Sistema
+Esta seção descreve os requisitos mínimos e recomendados do sistema para o GPC. Certifique-se de que seu computador atenda a esses requisitos antes de prosseguir com a instalação ou uso do sistema.
+
+_**Requisitos de Software**_ : 
+
+- **Java Development Kit (JDK):** JDK 19.0.2 ou versão mais recente.
+- **Apache Maven:** Versão 3.9.0 ou superior.
+- **Spring Boot:** Versão 3.0.4 ou superior.
+- **Hibernate:** Versão 6.1.4 ou superior.
+- **PostgreSQL Database:** Versão 15.2 ou superior.
+- **Postman:** Versão mais recente para testes de API.
+
+_**Dependências Utilizadas**_ : 
+
+Certifique-se de adicionar as seguintes dependências ao arquivo `pom.xml` do seu projeto Maven:
+
+- org.springframework.boot:spring-boot-starter-data-jpa
+- org.springframework.boot:spring-boot-starter-validation
+- org.springframework.boot:spring-boot-starter-web
+- org.flywaydb:flyway-core
+- org.postgresql:postgresql **(Escopo de tempo de execução)**
+- org.projectlombok:lombok
+- org.springframework.boot:spring-boot-starter-test
+- org.hibernate:hibernate-envers
+
+_**Configuração do PostgreSQL**_ : 
+
+Certifique-se de configurar corretamente o arquivo `application.properties` ou `application.yml` do seu projeto Spring Boot com as seguintes informações do PostgreSQL:
+
+```shell
+   spring.datasource.url=jdbc:postgresql://localhost:5432/[nome_do_banco_de_dados]
+   spring.datasource.username=[usuário_do_banco_de_dados]
+   spring.datasource.password=[senha_do_banco_de_dados]
+   spring.jpa.properties.hibernate.dialect=org.hibernate.dialect.PostgreSQLDialect
+```
+
+Certifique-se de substituir `[nome_do_banco_de_dados]`, `[usuário_do_banco_de_dados]` e `[senha_do_banco_de_dados]` pelos valores adequados para o seu ambiente.
+
 ## Guia de Instalação
 O Guia de Instalação fornece um passo a passo detalhado para configurar o ambiente de desenvolvimento do GPC. Siga as instruções fornecidas para garantir uma instalação correta e sem problemas.
 
 1. **_Pré-requisitos_**: Verifique e instale todas as dependências necessárias antes de prosseguir com a instalação.
-2. _**Download**_: Faça o download dos arquivos de instalação do GPC a partir do repositório oficial.
+2. **_Clone o Repositório_**: Clone este repositório em sua máquina local usando
+
+   ```shell
+   https://github.com/grupo09-projeto-integrador/GPC-Backend.git
+
 3. **_Configuração_**: Execute as etapas de configuração, incluindo a definição de credenciais e configurações de banco de dados.
 4. _**Compilação e Execução**_: Compile o código-fonte do GPC e execute o sistema em seu ambiente local.
-
-## Instruções de Uso
-Nesta seção, você encontrará informações sobre como utilizar o GPC para gerenciar o patrimônio comunitário.
-
-1.  _**Login**_: Aprenda como fazer login no sistema.
-2. **_Registro de Itens_**: Saiba como registrar novos itens hospitalares no sistema.
-3. **_Acompanhamento_**: Aprenda a rastrear o status dos itens registrados.
-5. _**Relatórios**_: Explore as opções de geração de relatórios para analisar o uso e o desempenho do sistema.
 
 ## Documentação da API
 A Documentação da API fornece detalhes técnicos sobre como interagir com o GPC por meio de uma interface de programação de aplicativos (API).
