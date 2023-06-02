@@ -17,12 +17,6 @@
   - [Instruções de Uso](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#instru%C3%A7%C3%B5es-de-uso)
   - [Documentação da API](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Documenta%C3%A7%C3%A3o#documenta%C3%A7%C3%A3o-da-api)
 
-- 🔧 [**Ferramentas e Tecnologias**](https://github.com/grupo09-projeto-integrador/GPC-Backend/wiki/Ferramentas-e-Tecnologias)
-  - [Linguagens de Programação](#linguagens-de-programação)
-  - [Frameworks](#frameworks)
-  - [Sistemas de Banco de Dados](#sistemas-de-banco-de-dados)
-  - [Controle de Versão](#controle-de-versão)
-
 - ❔ **FAQ**
   - [Perguntas Gerais](#perguntas-gerais)
   - [Solução de Problemas](#solução-de-problemas)
