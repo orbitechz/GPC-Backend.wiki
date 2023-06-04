@@ -70,3 +70,8 @@ A Documentação da API fornece detalhes técnicos sobre como interagir com o GP
   - [Pessoa](#pessoa)
   - [Usuario](#usuario)
 - [Conclusão](#conclusão)
+
+## Introdução
+Bem-vindo à documentação da API do GPC Backend. Esta API fornece endpoints para gerenciar ativos no sistema GPC.
+
+O objetivo desta documentação é fornecer todas as informações necessárias para entender e utilizar os recursos disponíveis na API do GPC Backend. Você encontrará detalhes sobre cada endpoint, incluindo as informações de autenticação, parâmetros esperados e exemplos de solicitações e respostas.
